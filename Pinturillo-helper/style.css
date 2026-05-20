@@ -1,0 +1,76 @@
+#wg-box{
+
+    position:fixed;
+
+    top:70px;
+
+    right:20px;
+
+    width:340px;
+
+    height:550px;
+
+    background:#1b1b1b;
+
+    border:2px solid #444;
+
+    border-radius:12px;
+
+    z-index:999999;
+
+    overflow:auto;
+
+    resize:both;
+
+    padding:10px;
+
+    color:white;
+
+    font-family:Arial;
+}
+
+#wg-title{
+
+    font-size:24px;
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+    font-weight:bold;
+}
+
+#wg-pattern{
+
+    background:#2c2c2c;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    margin-bottom:10px;
+
+    text-align:center;
+}
+
+.wg-word{
+
+    padding:8px;
+
+    margin:5px 0;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    transition:0.2s;
+}
+
+.wg-word:hover{
+
+    transform:scale(1.03);
+}
